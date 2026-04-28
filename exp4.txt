@@ -1,0 +1,110 @@
+
+
+
+
+
+arya.ranaware_comp23.5316071627e5@agentforce.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Go to: https://login.salesforce.com
+Login with your credentials
+If you see Classic:
+Click profile (top-right)
+Click “Switch to Lightning Experience”
+⚙️ PART 2: Open App Manager
+Click ⚙️ (top-right)
+Click Setup
+In left Quick Find, type:
+👉 App Manager
+Click App Manager
+➕ PART 3: Create New Lightning App
+Click “New Lightning App”
+📝 PART 4: App Details
+
+Fill:
+
+App Name → Student App (or any name)
+Developer Name → auto-filled
+Description → Demo Lightning App
+Branding → optional (skip)
+
+👉 Click Next
+
+⚙️ PART 5: App Options
+Leave everything default
+👉 Click Next
+🧰 PART 6: Utility Items
+Skip (not required)
+👉 Click Next
+🧭 PART 7: Navigation Items (IMPORTANT)
+
+Add these from Available → Selected:
+
+Accounts
+Contacts
+Reports
+Dashboards (optional)
+
+Arrange order:
+
+Accounts
+Contacts
+Reports
+Dashboards
+
+👉 Click Next
+
+🖥️ PART 8: Navigation Style & Settings
+
+Select:
+
+Navigation Style → Standard
+Form Factor → Desktop and Phone
+Setup Experience → Setup
+
+Leave all checkboxes unchecked
+👉 Click Next
+
+👤 PART 9: User Profiles (VERY IMPORTANT)
+
+Select:
+
+✔ System Administrator
+(Optional) Standard User
+
+👉 Click Save & Finish
+
+🔍 PART 10: Open Your App
+Click App Launcher (9 dots)
+Search your app name
+Click it
+
+🎉 Your Lightning App is ready!
